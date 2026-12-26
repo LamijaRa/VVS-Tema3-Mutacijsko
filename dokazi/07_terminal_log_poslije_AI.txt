@@ -1,0 +1,156 @@
+Last login: Fri Dec 25 17:57:05 on ttys000
+lamijaramic@Lamijas-MacBook-Pro ~ % cd ~/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica
+dotnet test
+Restore succeeded with 2 warning(s) in 0.5s
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj : warning NU1902: Package 'MailKit' 4.12.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-9j88-vvj5-vhgr
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj : warning NU1902: Package 'MimeKit' 4.12.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g7hc-96xr-gvvx
+  Cvjecara_Latica net8.0 succeeded with 55 warning(s) (2.8s) → Cvjecara_Latica/bin/Debug/net8.0/Cvjecara_Latica.dll
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj : warning NU1902: Package 'MailKit' 4.12.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-9j88-vvj5-vhgr
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj : warning NU1902: Package 'MimeKit' 4.12.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g7hc-96xr-gvvx
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Report.cs(26,16): warning CS8618: Non-nullable property 'Content' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Report.cs(26,16): warning CS8618: Non-nullable property 'PersonID' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Report.cs(26,16): warning CS8618: Non-nullable property 'Person' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Registercs.cs(11,23): warning CS8618: Non-nullable property 'FirstName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Registercs.cs(17,23): warning CS8618: Non-nullable property 'LastName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Registercs.cs(24,23): warning CS8618: Non-nullable property 'HomeAdress' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Registercs.cs(29,23): warning CS8618: Non-nullable property 'Email' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Registercs.cs(34,23): warning CS8618: Non-nullable property 'PhoneNumber' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Registercs.cs(39,23): warning CS8618: Non-nullable property 'Password' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Registercs.cs(45,23): warning CS8618: Non-nullable property 'ConfirmPassword' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/ProductSale.cs(18,16): warning CS8618: Non-nullable property 'Product' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/ProductOrder.cs(23,16): warning CS8618: Non-nullable property 'Order' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/ProductOrder.cs(23,16): warning CS8618: Non-nullable property 'Product' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Product.cs(54,16): warning CS8618: Non-nullable property 'Name' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Product.cs(54,16): warning CS8618: Non-nullable property 'ImageUrl' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Product.cs(54,16): warning CS8618: Non-nullable property 'Category' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Product.cs(54,16): warning CS8618: Non-nullable property 'Description' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Product.cs(54,16): warning CS8618: Non-nullable property 'productType' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Product.cs(54,16): warning CS8618: Non-nullable property 'Color' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Person.cs(23,16): warning CS8618: Non-nullable property 'FirstName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Person.cs(23,16): warning CS8618: Non-nullable property 'LastName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Person.cs(23,16): warning CS8618: Non-nullable property 'HomeAdress' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Payment.cs(34,16): warning CS8618: Non-nullable property 'DeliveryAddress' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Order.cs(34,16): warning CS8618: Non-nullable property 'Payment' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Order.cs(34,16): warning CS8618: Non-nullable property 'PersonID' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Order.cs(34,16): warning CS8618: Non-nullable property 'Person' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Discount.cs(23,16): warning CS8618: Non-nullable property 'DiscountCode' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Discount.cs(23,16): warning CS8618: Non-nullable property 'PersonID' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Cart.cs(23,16): warning CS8618: Non-nullable property 'Product' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Cart.cs(23,16): warning CS8618: Non-nullable property 'PersonID' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Models/Cart.cs(23,16): warning CS8618: Non-nullable property 'Person' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Views/Carts/ConfirmOrder.cshtml(18,45): warning CS8605: Unboxing a possibly null value.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Services/UnclaimedOrderChecker.cs(42,62): warning CS8604: Possible null reference argument for parameter 'toEmail' in 'Task IEmailService.SendReminder(string toEmail)'.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Services/UnclaimedOrderChecker.cs(61,72): warning CS8604: Possible null reference argument for parameter 'toEmail' in 'Task IEmailService.SendDeactivationNotice(string toEmail)'.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Services/EmailService.cs(19,92): warning CS8604: Possible null reference argument for parameter 's' in 'int int.Parse(string s)'.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/CartsController.cs(32,26): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Services/EmailService.cs(27,40): warning CS8604: Possible null reference argument for parameter 'address' in 'MailAddress.MailAddress(string address, string? displayName)'.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/CartsController.cs(33,19): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/HomeController.cs(107,25): warning CS8604: Possible null reference argument for parameter 'toEmail' in 'Task IEmailService.SendEmailAsync(string toEmail, string subject, string bodyHtml)'.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/HomeController.cs(218,28): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/HomeController.cs(218,28): warning CS8604: Possible null reference argument for parameter 's' in 'DateTime DateTime.Parse(string s)'.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/CartsController.cs(191,26): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/CartsController.cs(192,19): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/HomeController.cs(318,21): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/HomeController.cs(324,69): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/CartsController.cs(390,28): warning CS8601: Possible null reference assignment.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Controllers/CartsController.cs(417,52): warning CS8604: Possible null reference argument for parameter 'toEmail' in 'Task IEmailService.SendEmailAsync(string toEmail, string subject, string bodyHtml)'.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Views/Products/Details.cshtml(23,23): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Views/Products/Details.cshtml(28,15): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Views/Home/SearchResults.cshtml(17,24): warning CS8600: Converting null literal or possible null value to non-nullable type.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Views/Payments/Index.cshtml(40,47): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Views/Payments/Details.cshtml(23,39): warning CS8602: Dereference of a possibly null reference.
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Views/Payments/Delete.cshtml(24,39): warning CS8602: Dereference of a possibly null reference.
+  Cvjecara_Latica.Tests net8.0 succeeded with 11 warning(s) (1.1s) → Cvjecara_Latica.Tests/bin/Debug/net8.0/Cvjecara_Latica.Tests.dll
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/TDD/ZaliheServiceTests.cs(43,13): warning MSTEST0037: Use 'Assert.IsEmpty' instead of 'Assert.AreEqual' (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0037)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/TDD/ZaliheServiceTests.cs(56,13): warning MSTEST0037: Use 'Assert.IsEmpty' instead of 'Assert.AreEqual' (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0037)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/NaidaTest/ReportsControllerTests.cs(59,9): warning MSTEST0037: Use 'Assert.HasCount' instead of 'Assert.AreEqual' (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0037)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/ErnadTest/CartsControllerDrugiDioTests.cs(131,6): warning MSTEST0052: Remove the 'DynamicDataSourceType' argument to use the default auto detect behavior (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0052)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/ErnadTest/EmailServiceTests.cs(43,6): warning MSTEST0052: Remove the 'DynamicDataSourceType' argument to use the default auto detect behavior (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0052)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/ErnadTest/CartsControllerDrugiDioTests.cs(378,6): warning MSTEST0052: Remove the 'DynamicDataSourceType' argument to use the default auto detect behavior (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0052)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/ErnadTest/UnclaimedOrderCheckerTests.cs(272,6): warning MSTEST0052: Remove the 'DynamicDataSourceType' argument to use the default auto detect behavior (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0052)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/ErnadTest/CartsControllerDrugiDioTests.cs(493,6): warning MSTEST0052: Remove the 'DynamicDataSourceType' argument to use the default auto detect behavior (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0052)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/ErnadTest/CartsControllerDrugiDioTests.cs(516,6): warning MSTEST0052: Remove the 'DynamicDataSourceType' argument to use the default auto detect behavior (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0052)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/ErnadTest/CartsControllerDrugiDioTests.cs(536,6): warning MSTEST0052: Remove the 'DynamicDataSourceType' argument to use the default auto detect behavior (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0052)
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/ErnadTest/CartsControllerDrugiDioTests.cs(526,6): warning MSTEST0052: Remove the 'DynamicDataSourceType' argument to use the default auto detect behavior (https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0052)
+Test Parallelization enabled for /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/bin/Debug/net8.0/Cvjecara_Latica.Tests.dll (Workers: 8, Scope: MethodLevel)
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v4.0.1+0f7d528729 (64-bit .NET 8.0.34)
+[xUnit.net 00:00:00.03]   Discovering: Cvjecara_Latica.Tests
+[xUnit.net 00:00:00.04]   Discovered:  Cvjecara_Latica.Tests
+  Cvjecara_Latica.Tests test net8.0 succeeded (1.7s)
+
+Test summary: total: 574, failed: 0, succeeded: 573, skipped: 1, duration: 1.7s
+Build succeeded with 68 warning(s) in 6.2s
+lamijaramic@Lamijas-MacBook-Pro Cvjecara_Latica % rm -rf Cvjecara_Latica.Tests/TestResults
+dotnet test --collect:"XPlat Code Coverage"
+reportgenerator -reports:"Cvjecara_Latica.Tests/TestResults/*/coverage.cobertura.xml" -targetdir:coverage-poslije -reporttypes:Html
+cd Cvjecara_Latica.Tests
+dotnet stryker --mutate "**/Controllers/CartsController.cs"
+Restore succeeded with 2 warning(s) in 0.3s
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj : warning NU1902: Package 'MailKit' 4.12.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-9j88-vvj5-vhgr
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj : warning NU1902: Package 'MimeKit' 4.12.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g7hc-96xr-gvvx
+  Cvjecara_Latica net8.0 succeeded with 2 warning(s) (0.3s) → Cvjecara_Latica/bin/Debug/net8.0/Cvjecara_Latica.dll
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj : warning NU1902: Package 'MailKit' 4.12.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-9j88-vvj5-vhgr
+    /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj : warning NU1902: Package 'MimeKit' 4.12.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g7hc-96xr-gvvx
+  Cvjecara_Latica.Tests net8.0 succeeded (0.1s) → Cvjecara_Latica.Tests/bin/Debug/net8.0/Cvjecara_Latica.Tests.dll
+Test Parallelization enabled for /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/bin/Debug/net8.0/Cvjecara_Latica.Tests.dll (Workers: 8, Scope: MethodLevel)
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v4.0.1+0f7d528729 (64-bit .NET 8.0.34)
+[xUnit.net 00:00:00.03]   Discovering: Cvjecara_Latica.Tests
+[xUnit.net 00:00:00.04]   Discovered:  Cvjecara_Latica.Tests
+  Cvjecara_Latica.Tests test net8.0 succeeded (2.9s)
+
+Test summary: total: 574, failed: 0, succeeded: 573, skipped: 1, duration: 2.9s
+Build succeeded with 4 warning(s) in 3.8s
+
+Attachments:
+  /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/TestResults/56446e4e-fa9a-4c60-a683-56e05bc4b450/coverage.cobertura.xml
+2026-12-26T14:30:41: Arguments
+2026-12-26T14:30:41:  -reports:Cvjecara_Latica.Tests/TestResults/*/coverage.cobertura.xml
+2026-12-26T14:30:41:  -targetdir:coverage-poslije
+2026-12-26T14:30:41:  -reporttypes:Html
+2026-12-26T14:30:41: Writing report file 'coverage-poslije/index.html'
+2026-12-26T14:30:41: Report generation took 0.2 seconds
+
+   _____ _              _               _   _ ______ _______  
+  / ____| |            | |             | \ | |  ____|__   __| 
+ | (___ | |_ _ __ _   _| | _____ _ __  |  \| | |__     | |    
+  \___ \| __| '__| | | | |/ / _ \ '__| | . ` |  __|    | |    
+  ____) | |_| |  | |_| |   <  __/ |    | |\  | |____   | |    
+ |_____/ \__|_|   \__, |_|\_\___|_| (_)|_| \_|______|  |_|    
+                   __/ |                                      
+                  |___/                                       
+
+
+Version: 5.2.0
+
+[14:30:41 INF] Analysis starting.
+[14:30:41 INF] Analyzing 1 test project(s).
+[14:30:43 INF] Picking net8.0 for project /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj. 
+[14:30:43 INF] Found project /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj to mutate.
+[14:30:43 INF] Analysis complete.
+[14:30:43 INF] Building test project /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests/Cvjecara_Latica.Tests.csproj (1/1)
+[14:30:43 INF] Building project Cvjecara_Latica.Tests.csproj using dotnet build Cvjecara_Latica.Tests.csproj -c Debug --property:Platform=AnyCPU (directory /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.Tests.)
+[14:30:49 INF] Number of tests found: 567 for project /Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica/Cvjecara_Latica.csproj. Initial test run started.
+[14:30:54 INF] 1697 mutants created
+[14:30:54 INF] Capture mutant coverage using 'CoverageBasedTest' mode.
+Hint: by passing "--open-report or -o" the report will open automatically and 
+update the report in real-time.
+[14:30:56 INF] 5     mutants got status CompileError. Reason: Mutant caused compile errors
+[14:30:56 INF] 2     mutants got status NoCoverage.   Reason: Not covered by any test.
+[14:30:56 INF] 31    mutants got status Ignored.      Reason: Removed by block already covered filter
+[14:30:56 INF] 1449  mutants got status Ignored.      Reason: Removed by mutate filter
+[14:30:56 INF] 1487  total mutants are skipped for the above mentioned reasons
+[14:30:56 INF] 210   total mutants will be tested
+████████████████████████████████████████████████████████████████████████████████
+100.00% │ Testing mutant 210 / 210 │ K 173 │ S 37 │ T 0 │ E 0 │ ~0m 0...00:00:12                                                                                
+Killed:   173
+Survived:  37
+Timeout:    0
+Errors:    0
+
+Your html report has been generated at:
+/Users/lamijaramic/Desktop/VVS-Tema3-Mutacijsko/Cvjecara_Latica/Cvjecara_Latica.
+Tests/StrykerOutput/2026-12-26.14-30-41/reports/mutation-report.html
+You can open it in your browser of choice.
+[14:31:09 INF] Time Elapsed 00:00:27.6486483
+[14:31:09 INF] The final mutation score is 81.60 %
+lamijaramic@Lamijas-MacBook-Pro Cvjecara_Latica.Tests % 
